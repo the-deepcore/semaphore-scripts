@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 
-sem-version node 14.21.3
+sem-version node 24.18.0
 sem-version ruby 3.2.0
 
 gem install bundler -v '2.3.7' --no-document
